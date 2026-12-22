@@ -1,0 +1,2 @@
+# raceclickerscript
+auto rebirth
